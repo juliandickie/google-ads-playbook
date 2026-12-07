@@ -67,6 +67,10 @@ Behaviour that differs from the original plan text, decided during the subagent-
 
 Do this once a year at the latest and well before the pinned version's sunset (https://developers.google.com/google-ads/api/docs/sunset-dates; the client drops a version from new releases a few months before its sunset). Read the new version's breaking changes in the release notes. Run every export and deep query with `validate_only` on the old and the new version against a live account (a scratch script over `gaql.QUERIES` and `deep.QUERIES` through `pull.service`), fix what the new version rejects with a fallback for files the old version wrote, then move `API_VERSION`, the uv floor and the test that names it together, and release.
 
+## State at 2026-12-07
+
+Plugin 0.2.5: gads and gads-audit point the second opinion at paid-ads (`/paid-ads:ads audit google`), because claude-ads was renamed paid-ads in 3.0.0 and the amh catalog now installs paid-ads@amh. 218 tests pass. Merged to main through a PR, not tagged (the tag waits for Julian's go).
+
 ## State at 2026-10-26
 
 Plugin 0.2.3 on main (f8f91ee), tagged v0.2.3, pushed, and installed from the outfit catalog: the MCP definition moved out of the root `.mcp.json`, leakage withholds the true new-customer ROAS under a value coverage floor, `gads audit` writes the five mistakes and the Follow-up line and says when the 30-day read is unavailable, `gads normalise` writes gads.json, `gads ceiling` takes the workspace currency, and the generated reports' wording was tidied.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5 - 2026-12-07
+
+- Skills: gads and gads-audit point the second opinion at paid-ads (Claude Ads, renamed in 3.0), `/paid-ads:ads audit google`, and describe it as deterministic scoring on 10 Tier-1 Google controls. The old claude-ads "80-check" wording no longer matched what installs, and the "when claude-ads is installed" condition could never be true after the rename, so the second opinion was silently skipped.
+
 ## 0.2.4 - 2026-10-26
 
 - G37 compares the 30-day CPA with the tCPA in the same unit. windows.json carries CPA in the account currency and the target is in micros, so G37 printed a CPA of 0.00 and about 100 percent apart on every account; an audit regenerated now can read pass where it read warning.
