@@ -49,7 +49,7 @@ For each brand token in `gads.json` (and the two or three brand-plus-product phr
 
 ## Sibling plugins (compose by name, never by tool namespace)
 
-- claude-ads `/ads audit` for a second, scored 80-check opinion when it is installed. `gads audit` already walks every control in `references/06`.
+- paid-ads (Claude Ads, renamed in 3.0) `/paid-ads:ads audit google` for a second, deterministically scored opinion on 10 Tier-1 Google controls when it is installed. `gads audit` already walks every control in `references/06`.
 - Copy School `voc-research` for customer language mining and `10x-landing-pages` for landing page briefs, when installed.
 - creators-studio `/create-image` and `/create-video` for creative generation.
 - The bundled `google-ads` MCP for live questions. Its tools are `customers_list_accessible_customers`, `search_search` (structured: customer_id, fields, resource, conditions, orderings, limit; not a GAQL string), and `metadata_get_resource_metadata`. The last two also take an optional `login_customer_id` for an account under a different manager. Prefer `gads pull` for anything a calculator will consume.

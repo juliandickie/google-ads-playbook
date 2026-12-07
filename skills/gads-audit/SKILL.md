@@ -45,7 +45,7 @@ Prompts are in `${CLAUDE_PLUGIN_ROOT}/references/10-prompts.md` Part 1. For each
 
 ## The deeper pass
 
-`gads audit` already walks `06-google-audit-checklist.md` by section and marks every control pass, fail, warning, partial or no evidence. When claude-ads is installed, run `/ads audit` on the same exports for a second, scored 80-check opinion and reconcile: anything it flags that audit.md does not gets an added recommendation in audit-review.md.
+`gads audit` already walks `06-google-audit-checklist.md` by section and marks every control pass, fail, warning, partial or no evidence. When paid-ads (Claude Ads, renamed in 3.0) is installed, run `/paid-ads:ads audit google` on the same exports for a second, deterministically scored opinion on its 10 Tier-1 Google controls and reconcile: anything it flags that audit.md does not gets an added recommendation in audit-review.md.
 
 ## Report shape
 
