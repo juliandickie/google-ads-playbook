@@ -69,7 +69,7 @@ Do this once a year at the latest and well before the pinned version's sunset (h
 
 ## State at 2026-12-07
 
-Plugin 0.2.5: gads and gads-audit point the second opinion at paid-ads (`/paid-ads:ads audit google`), because claude-ads was renamed paid-ads in 3.0.0 and the amh catalog now installs paid-ads@amh. 218 tests pass. Merged to main through a PR, not tagged (the tag waits for Julian's go).
+Plugin 0.2.5: gads and gads-audit point the second opinion at paid-ads (`/paid-ads:ads audit google`), because claude-ads was renamed paid-ads in 3.0.0 and the amh catalog now installs paid-ads@amh. 218 tests pass. Merged to main through PR #1 (cbb1e73), tagged v0.2.5 and pushed, and installed from the outfit catalog.
 
 ## State at 2026-10-26
 
